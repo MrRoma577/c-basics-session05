@@ -1,0 +1,15 @@
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\bin\Debug\net10.0\GNet5-basic-CSharp.exe
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\bin\Debug\net10.0\GNet5-basic-CSharp.deps.json
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\bin\Debug\net10.0\GNet5-basic-CSharp.runtimeconfig.json
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\bin\Debug\net10.0\GNet5-basic-CSharp.dll
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\bin\Debug\net10.0\GNet5-basic-CSharp.pdb
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-basic-CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-basic-CSharp.AssemblyInfoInputs.cache
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-basic-CSharp.AssemblyInfo.cs
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-basic-CSharp.csproj.CoreCompileInputs.cache
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-basic-CSharp.dll
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\refint\GNet5-basic-CSharp.dll
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-basic-CSharp.pdb
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-basic-CSharp.genruntimeconfig.cache
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\ref\GNet5-basic-CSharp.dll
+C:\Users\Main\source\repos\GNet5-basic-CSharp.sol\GNet5-basic-CSharp\obj\Debug\net10.0\GNet5-ba.6AE3F356.Up2Date

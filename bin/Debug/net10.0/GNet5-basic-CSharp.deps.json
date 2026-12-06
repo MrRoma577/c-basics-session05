@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GNet5-basic-CSharp/1.0.0": {
+        "runtime": {
+          "GNet5-basic-CSharp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GNet5-basic-CSharp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
